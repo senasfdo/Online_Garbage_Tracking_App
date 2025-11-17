@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">Eco Track</string>
+    <string name="onb1">Welcome To EcoTrack</string>
+    <string name="onbtxt1"> "Never miss a garbage collection day! ”</string>
+    <string name="onbtxt2"> “Get real-time updates on  your area\'s garbage collection schedule and waste type ."</string>
+    <string name="onb2"> Special Request</string>
+    <string name="onb2txt1"> &quot;Need a special pickup&quot;</string>
+    <string name="onb2txt2"> &quot;Easily request garbage collection on a date that works for you&quot;</string>
+    <string name="onb3"> "Live Track Location</string>
+    <string name="onb3txt"> &quot;Track your garbage truck in real time and know exactly when it arrives at your location.&quot;</string>
+    <string name="logintxt1">Welcome Back</string>
+    <string name="logintxt2">Login to your account</string>
+    <string name="enterUser"> Enter username</string>
+    <string name="enterPassword"> Enter password</string>
+    <string name="login">Login</string>
+    <string name="sign"> Sign Up</string>
+    <string name="Reg">Register</string>
+    <string name="enterEmail">Enter Email</string>
+    <string name="confirmPswd">confirm password</string>
+    <string name="home">Home</string>
+    <string name="enterAddress">Enter Your Address</string>
+    <string name="detailstxt1"> Days Of Collection</string>
+    <string name="Track">Track</string>
+    <string name="Tracktxt1">10 Minutes away form your location</string>
+    <string name="Resavation">Resavation</string>
+    <string name="garbageType"> Garbage Type</string>
+    <string name="garbageTypetxt2">Garbage Weight(kg)</string>
+    <string name="enterdate">  Enter date</string>
+    <string name="resavationtxt1">Charges for resavation</string>
+    <string name="payment"> Payment</string>
+    <string name="paynow">Pay Now</string>
+    <string name="Notification">Notification</string>
+    <string name="editDetails">Edit Details</string>
+    <string name="Profile">Profile</string>
+    <string name="Settings">Settings</string>
+    <string name="Language"> Language</string>
+    <string name="AccountSecurity">Account Security</string>
+    <string name="Feedback"> Feedback</string>
+    <string name="Darkmode"> Dark mode</string>
+
+
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:title="Home"
+        android:icon="@drawable/baseline_add_home_24"
+        android:id="@+id/ihome"/>
+    <item android:title="Resavation"
+        android:icon="@drawable/baseline_airport_shuttle_24"
+        android:id="@+id/ires"/>
+    <item android:title="Notifi"
+        android:icon="@drawable/baseline_circle_notifications_24"
+        android:id="@+id/inotifi"/>
+    <item android:title="Profile"
+        android:icon="@drawable/baseline_account_circle_24"
+        android:id="@+id/iprofile"/>
+</menu>
